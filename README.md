@@ -22,6 +22,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Supplier & Contract Management](#supplier--contract-management)
   - [Supplier Relationship Management (SRM)](#supplier-relationship-management-srm)
   - [Contract Lifecycle Management (CLM)](#contract-lifecycle-management-clm)
+- [AI Evaluation](#ai-evaluation)
 - [Related Awesome Lists](#related-awesome-lists)
 
 ## Open Source E-Procurement Platforms
@@ -62,6 +63,12 @@ Specialized software modules designed for evaluating vendor risk, tracking perfo
 
 - [Agiloft CLM](https://www.agiloft.com/) — Configurable contract management suite automating contract creation, approval workflows, and renewal alerts.
 - [DocuSign CLM](https://www.docusign.com/) — Enterprise contract engine integrating e-signature pipelines into purchasing agreements and vendor contracts.
+
+## AI Evaluation
+
+Benchmarks that measure how AI models perform on procurement work.
+
+- [Procurement Bench](https://procurementlab.org/en/procurement-benchmark/) — Independent benchmark of AI models on long buyer tasks in contract management, negotiation, and tenders, with open results.
 
 ## Related Awesome Lists
 
