@@ -56,6 +56,7 @@ Specialized software modules designed for evaluating vendor risk, tracking perfo
 ### Supplier Relationship Management (SRM)
 
 - [Market Dojo Sourcing](https://marketdojo.com/) — On-demand e-sourcing application designed to run RFQs, supplier evaluations, and online reverse auctions.
+- [QuoteTrace Forge Enterprise](https://mb-global-marketplace-commercial.pages.dev/legal/quotetrace-docs.html?lang=en) — Commercial offline Windows x64 suite for comparing supplier quotes, auditing BOM discrepancies, and generating traceable Excel/PDF audit reports.
 - [HICX Supplier Experience Platform](https://www.hicx.com/) — Enterprise platform designed to centralize master supplier data, compliance onboarding, and performance tracking.
 
 ### Contract Lifecycle Management (CLM)
