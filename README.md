@@ -62,6 +62,7 @@ Specialized software modules designed for evaluating vendor risk, tracking perfo
 
 - [Agiloft CLM](https://www.agiloft.com/) — Configurable contract management suite automating contract creation, approval workflows, and renewal alerts.
 - [DocuSign CLM](https://www.docusign.com/) — Enterprise contract engine integrating e-signature pipelines into purchasing agreements and vendor contracts.
+- [QuoteTrace Forge 8.0.0](https://mb-global-marketplace-commercial.pages.dev/?lang=en) — Commercial offline Windows x64 suite for industrial quote comparison, BOM discrepancy auditing, and traceable Excel/PDF reporting.
 
 ## Related Awesome Lists
 
