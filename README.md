@@ -1,28 +1,26 @@
-# Awesome Procurement Systems [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Procurement Systems
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Open Source E-Procurement Platforms](#open-source-e-procurement-platforms)
+- [Enterprise Source-to-Pay (S2P) Suites](#enterprise-source-to-pay-s2p-suites)
+- [Procurement Intake & Orchestration](#procurement-intake-orchestration)
+- [Supplier & Contract Management](#supplier-contract-management)
+  - [Supplier Relationship Management (SRM)](#supplier-relationship-management-srm)
+  - [Contract Lifecycle Management (CLM)](#contract-lifecycle-management-clm)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for procurement systems, e-sourcing tools, purchase order automation, supplier relationship management (SRM), and procure-to-pay (P2P) platforms.
 
 Procurement systems automate corporate purchasing, streamline supplier selection, manage contract lifecycles, and enforce spend compliance across enterprise operations. This list is intended for procurement specialists, supply chain leads, purchasing managers, and enterprise software architects.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Open Source E-Procurement Platforms](#open-source-e-procurement-platforms)
-- [Enterprise Source-to-Pay (S2P) Suites](#enterprise-source-to-pay-s2p-suites)
-- [Procurement Intake & Orchestration](#procurement-intake--orchestration)
-- [Supplier & Contract Management](#supplier--contract-management)
-  - [Supplier Relationship Management (SRM)](#supplier-relationship-management-srm)
-  - [Contract Lifecycle Management (CLM)](#contract-lifecycle-management-clm)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Open Source E-Procurement Platforms
 
@@ -78,4 +76,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
